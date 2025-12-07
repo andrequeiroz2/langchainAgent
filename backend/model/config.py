@@ -201,8 +201,3 @@ if __name__ == "__main__":
         print("  pip install langchain-google-genai  # For Gemini models")
         print("  pip install langchain-openai        # For OpenAI/GPT models")
         print("  pip install langchain-anthropic     # For Anthropic/Claude models")
-
-
-    mensagem = "Oi! Me defina o que e o langchain."
-    resposta = modelos["gemini"].invoke(mensagem)
-    print(resposta)
