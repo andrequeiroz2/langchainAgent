@@ -43,7 +43,7 @@ MODELS=[
 2. Use in your code:
 
 ```python
-from langchain_agent_config import ModelsEnv, read_env_file
+from backend.model import ModelsEnv, read_env_file
 from pathlib import Path
 import json
 
