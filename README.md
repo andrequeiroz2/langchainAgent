@@ -14,7 +14,7 @@ A Python library for managing multiple LangChain model configurations with valid
 ## Installation
 
 ```bash
-pip install langchain-agent-config
+pip install langchain-models-config
 ```
 
 ## Quick Start
