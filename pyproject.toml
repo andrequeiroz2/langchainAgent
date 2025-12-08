@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "langchain-agent-config"
+name = "langchain-models-config"
 version = "0.0.1"
 description = "A library for managing multiple LangChain model configurations with validation and automatic agent creation"
 readme = "README.md"

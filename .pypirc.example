@@ -1,0 +1,17 @@
+# Exemplo de arquivo .pypirc
+# Copie este arquivo para ~/.pypirc e preencha com seus tokens
+
+[distutils]
+index-servers =
+    pypi
+    testpypi
+
+[pypi]
+username = __token__
+password = pypi-SEU_TOKEN_AQUI
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = __token__
+password = pypi-SEU_TOKEN_TEST_PYPI_AQUI
+
